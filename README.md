@@ -8,7 +8,7 @@
 
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows)](#المتطلبات)
 [![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-Free%2019%20%2F%2020%20%2F%2021-E2B857?style=flat-square)](#المتطلبات)
-[![GPU & CPU](https://img.shields.io/badge/CUDA%20%7C%20CPU-Auto--Detect-22C55E?style=flat-square)](#طريقة-التثبيت-في-3-خطوات)
+[![GPU & CPU](https://img.shields.io/badge/CUDA%20%7C%20CPU-Auto--Detect-22C55E?style=flat-square)](#طريقة-التثبيت-في-خطوتين-فقط)
 [![License](https://img.shields.io/badge/License-MIT%20%2B%20Third--Party-blue?style=flat-square)](#التراخيص-وإسناد-المصادر)
 
 </div>
@@ -53,12 +53,12 @@
 
 ---
 
-## 🚀 طريقة التثبيت في 3 خطوات
+## 🚀 طريقة التثبيت في خطوتين فقط
 
-### الخطوة 1: تحميل وفك الضغط
-1. حمّل ملف الإصدار **`Muzamin_v1.0_Release.zip`** من صفحة **Releases** وافتحه — ستجد داخله **ملفين فقط**:
-   - **`Install_Muzamin.bat`** *(التثبيت)*
-   - **`Uninstall_Muzamin.bat`** *(الإزالة)*
+### الخطوة 1: تحميل وفتح الملف
+- حمّل ملف الإصدار **`Muzamin_v1.0_Release.zip`** من صفحة **Releases** وافتحه — ستجد داخله **ملفين فقط**:
+  - **`Install_Muzamin.bat`** *(التثبيت)*
+  - **`Uninstall_Muzamin.bat`** *(الإزالة)*
 
 ### الخطوة 2: تشغيل المثبّت الذكي بضغطة زر
 - اضغط ضغطاً مزدوجاً على **`Install_Muzamin.bat`** وانتظر حتى ينتهي.
@@ -67,23 +67,17 @@
   2. التحقق من وجود **Python 3.12** وتثبيته عبر `winget` إن لم يكن موجوداً.
   3. التحقق من وجود **FFmpeg** (يستخدم `bin\ffmpeg.exe` المحلي أولاً إن أرفقته، أو `PATH`، أو يثبّته تلقائياً عبر `winget`).
   4. اكتشاف كرت شاشة **NVIDIA** تلقائياً وتثبيت **PyTorch CUDA (`cu126`)** أو **PyTorch CPU** في بيئة معزولة `.venv`.
-  5. تثبيت سكربت **`Muzamin.lua`** وحزمة القوالب **`Muzamin.drfx`** داخل مجلدات DaVinci Resolve وإنشاء اختصارات في قائمة ابدأ (**Start → Muzamin**).
-
-### الخطوة 3: خطوة مرة واحدة فقط داخل DaVinci Resolve (Power Bins)
-لكي تعمل قوالب Fusion القابلة للتعديل تلقائياً في جميع مشاريعك للأبد:
-1. افتح **DaVinci Resolve** (أعد تشغيله إذا كان مفتوحاً أثناء التثبيت).
-2. انتقل إلى صفحة **Edit** وافتح **`Effects → Titles → Muzamin`**.
-3. اسحب قالب **`Muzamin Caption`** وأفلته داخل **Power Bins** *(من قائمة Media Pool ← `View → Show Power Bins`)*، أو داخل **Media Pool** للمشروع الحالي.
+  5. تثبيت سكربت **`Muzamin.lua`** وحزمة القوالب **`Muzamin.drfx`** وملف الاستيراد التلقائي **`Muzamin_Template.drb`** داخل النظام وإنشاء اختصارات في قائمة ابدأ (**Start → Muzamin**).
 
 ---
 
-## ▶️ التشغيل اليومي
+## ▶️ التشغيل اليومي (بدون سحب أي قالب يدوياً!)
 
-1. افتح مشروعك والتايملاين في **DaVinci Resolve**.
+1. افتح مشروعك والتايملاين في **DaVinci Resolve** *(أعد تشغيل دافنشي مرة واحدة بعد التثبيت)*.
 2. من الشريط العلوي في دافنشي اختر:
    - **`Workspace → Scripts → Edit → Muzamin`** *(أو `Workspace → Scripts → Utility → Muzamin`)*.
    - *(أو من قائمة ابدأ في ويندوز: `Start → Muzamin → Muzamin Studio`)*.
-3. اختر سورة من **المصحف العثماني** أو الصق نصك المشكّل، واضغط **«ابدأ مزامنة النص المشكّل الآن»**، ثم **«تطبيق على تايملاين دافنشي»**.
+3. اختر سورة من **المصحف العثماني** أو الصق نصك المشكّل، واضغط **«ابدأ مزامنة النص المشكّل الآن»**، ثم **«تطبيق على تايملاين دافنشي»** — وسيتم استيراد قالب **`Muzamin Caption`** تلقائياً داخل كل مشروع جديد بدون الحاجة لسحب أي قالب يدوياً!
 
 ---
 
