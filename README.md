@@ -1,6 +1,6 @@
 <div align="center" dir="rtl">
 
-<img src="frontend/logo.png" alt="شعار مُزامِن" width="110" />
+<img src="frontend/logo.png" alt="شعار مُزامِن.png" width="110" />
 
 # مُزامِن (Muzamin) `v1.0`
 
